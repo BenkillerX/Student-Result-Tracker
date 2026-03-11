@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Result Tracker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+  <h1>Student Result Tracker</h1>
+
+  <section class="from-input-section">
+    <div class="form-container">
+    <!-- Add Student Form -->
+    <div class="form-box">
+      <h2>Add Student</h2>
+      <input type="text" placeholder="Student Name" class="js-stu-name-input">
+      <input type="text" placeholder="Student ID" class="js-stu-id-input">
+    </div>
+
+    <!-- Add Score Form (Multiple Subjects) -->
+    <div class="form-box">
+      <h2>Add Scores</h2>
+      <!-- math Input -->
+      <label for="Math">Math:</label>
+      <input type="number" placeholder="Math" id="Math" class="js-math-input" max="2">
+        <!-- English Input -->
+      <label for="Eng">English:</label>
+      <input type="number" placeholder="English" id="Eng" class="js-eng-input">
+        <!-- Science input -->
+      <label for="Science">Science:</label>
+      <input type="number" placeholder="Science" id="Science" class="js-sci-input">
+        <!-- History input -->
+      <label for="History">History:</label>
+      <input type="number" placeholder="History" id="History" class="js-his-input">
+    </div>
+  </div>
+
+  <div class="button-section">
+    <button class="add-btn js-add-btn">Add Scores And Student</button>
+  </div>
+  </section>
+  
+
+  <!-- Result Table -->
+  <table>
+    <thead>
+      <tr>
+        <th>Student ID</th>
+        <th>Name</th>
+        <th>Math</th>
+        <th>English</th>
+        <th>Science</th>
+        <th>History</th>
+        <th>Average</th>
+        <th>Delete</th>
+        <th>Edit</th>
+      </tr>
+    </thead>
+    <tbody class="js-student-display" >
+      <!-- <tr>
+        <td>STU001</td>
+        <td>John Doe</td>
+        <td>85</td>
+        <td>90</td>
+        <td>78</td>
+        <td>88</td>
+        <td class="average">85.25</td>
+      </tr> -->
+    </tbody>
+  </table>
+
+</body>
+<script type="module" src="script.js"></script>
+</html>
